@@ -1,5 +1,3 @@
-use std::{i128, string};
-
 fn main() {
     let x: i32 = -42;//signed integer can be negative or positive
     let y: u64 = 100;//unsigned only positive nums
@@ -46,9 +44,14 @@ fn compunds() {
     //tuples
     let hum: (String, i64, bool) = ("alice".to_string(), 30, true);
     println!("hum tuple:   {:?}", hum);
-    let mixxx: (&str, i64, bool, [i32; 5]) = ("steve", 222, true, [1, 3, 4, 5, 6]);
+    let mixxx: (&str, i64, bool, [i32; 5]) = ("steve", 222, true, [1, 3, 4, 5, 6]);//list in tuple
     println!("mix is {mixxx:?}");
     //sliceesss
+    //what is a slice :
+    let arr: [char;5] = ['a','b','c','d','e']; //ats a char , char means a SINNGLE CHRACTER , JUST ONE 
+    let slice : &[char] = &arr[1..3];
+    println!("{:?}",slice);//output : b ,c cuz its skipping to direct one and 3
     let numm: &[i32] = &[1, 2, 3, 4, 5];
     println!("{numm:?}");
 }
+//36:00
