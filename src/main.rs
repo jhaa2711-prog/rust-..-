@@ -1,4 +1,4 @@
-use std::io;  
+use std::io;  //explanations.md line1 and 4
 fn main(){
     println!("hi");
     gueess();
@@ -6,7 +6,7 @@ fn main(){
 fn gueess(){
  println!("number ");
 println!("inp. your number");
-let mut guess = String::new();
+let mut guess = String::new();//creates a empty 'string'
 
 io::stdin()
     .read_line(&mut guess)
