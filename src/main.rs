@@ -6,10 +6,14 @@ fn main(){
 fn gueess(){
  println!("number ");
 println!("inp. your number");
-let mut guess = String::new();//creates a empty 'string'
+let mut guess = String::new();//creates a empty 'string' 
 
 io::stdin()
-    .read_line(&mut guess)
-    .expect("fai;ed to read ");
+    .read_line(&mut guess)//takes the input 
+    .expect("failed to read ");
+//trials and errors 
+/* meaning 
+if it fails ... it fails :D 
+it happens when its a err not ok , expect*/
 println!("you guessed : {guess}");
 }
