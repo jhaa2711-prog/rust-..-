@@ -56,7 +56,7 @@ fn common_prog_con() {
     let spaces = spaces.len();
 println!("The value of spaces is: {spaces}");
 
-// DATA TYPES//
+// DATA TYPES//. 
 
     
    }
