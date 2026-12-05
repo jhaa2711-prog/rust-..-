@@ -1,9 +1,10 @@
-use std::cmp::Ordering;
+/*use std::cmp::Ordering;
 use std::io;
 
 use rand::prelude::*;
-
+*/
 fn main() {
+    common_prog_con(); /*
     println!("Guess the number!");
 
     let secret_number = rand::rng().random_range(1..=100);
@@ -32,5 +33,30 @@ fn main() {
                 break;
             }
         }
-    }
+    }*/
 }
+
+fn common_prog_con() {
+    let mut x =5;
+    println!("The value of x is: {x}");
+    {let x = x * x;
+    println!("The value of x in the inner scope is: {x}");}
+    x = 6;
+    println!("The value of x is: {x}");
+    //bcz of mut , we can change the value of x
+    //as the value is changed after the first print statement, the second print statement will print the new value of x which is 6
+    //can make constants using const keyword
+
+    /* Shadowing:
+       Shadowing means declaring a new variable with the same name using `let`.
+       The new variable temporarily hides the previous variable.
+
+    */
+        let spaces = "   ";
+    let spaces = spaces.len();
+println!("The value of spaces is: {spaces}");
+
+// DATA TYPES//
+
+    
+   }
