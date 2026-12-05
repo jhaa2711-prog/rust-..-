@@ -57,6 +57,16 @@ fn common_prog_con() {
 println!("The value of spaces is: {spaces}");
 
 // DATA TYPES//. 
+// dont mind the OS 
+/* there are two types , scalar & compound
+scalar type :-  it represents a SINGLE value , there are four main scalar types in Rust: integers, floating-point numbers, booleans, and characters 
+*/
+// =========INTEGER TYPES ============
+// explanations.md line 18
+    
+    let x :f64 = -2.90;
+    println!("The value of x is: {x}");//all floats ae SIGNED
 
+    let c = 'z';
     
    }
