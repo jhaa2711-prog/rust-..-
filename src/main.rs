@@ -69,4 +69,5 @@ scalar type :-  it represents a SINGLE value , there are four main scalar types 
 
     let c = 'z';
     
+// explanations.md line 21 or 20
    }
