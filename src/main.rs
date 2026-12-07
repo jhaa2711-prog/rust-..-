@@ -70,4 +70,17 @@ scalar type :-  it represents a SINGLE value , there are four main scalar types 
     let c = 'z';
     
 // explanations.md line 21 or 20
+
+
+{//tup
+let xTUP: (i64,u8,f34) = (-682,89,0.69);
+let Mut m = &xTUP;
+let m = m.2;
+println!("m={m}");
+}
+//lists 
+{let m:[3;9];
+println!("{m}");//prints [3,3,3,3,3,3,3,3,3];}
+
+
    }
